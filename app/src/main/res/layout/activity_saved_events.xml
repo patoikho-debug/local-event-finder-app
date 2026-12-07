@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/pref"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:id="@+id/savedMain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Events"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvNoSavedEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No saved events yet 😕\n\nBrowse events on the home page and tap 'Save' to add your favourites here!"
+            android:textSize="16sp"
+            android:textColor="#7B8FA1"
+            android:visibility="gone"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="60dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Saved events list">
+
+            <LinearLayout
+                android:id="@+id/savedContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</RelativeLayout>

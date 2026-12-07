@@ -1,0 +1,117 @@
+<html>
+<head>
+<title>activity_main.xml</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #080808; font-style: italic;}
+.s1 { color: #174ad4;}
+.s2 { color: #080808;}
+.s3 { color: #067d17;}
+.s4 { color: #0033b3;}
+</style>
+</head>
+<body bgcolor="#ffffff">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#c0c0c0" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+activity_main.xml</font>
+</center></td></tr></table>
+<pre><span class="s0">&lt;?</span><span class="s1">xml version</span><span class="s3">=&quot;1.0&quot; </span><span class="s1">encoding</span><span class="s3">=&quot;utf-8&quot;</span><span class="s0">?&gt;</span>
+<span class="s2">&lt;</span><span class="s4">LinearLayout </span><span class="s1">xmlns:android</span><span class="s3">=&quot;http://schemas.android.com/apk/res/android&quot;</span>
+    <span class="s1">xmlns:app</span><span class="s3">=&quot;http://schemas.android.com/apk/res-auto&quot;</span>
+    <span class="s1">xmlns:tools</span><span class="s3">=&quot;http://schemas.android.com/tools&quot;</span>
+    <span class="s1">android:id</span><span class="s3">=&quot;@+id/main&quot;</span>
+    <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+    <span class="s1">android:layout_height</span><span class="s3">=&quot;match_parent&quot;</span>
+    <span class="s1">android:orientation</span><span class="s3">=&quot;vertical&quot;</span>
+    <span class="s1">android:padding</span><span class="s3">=&quot;24dp&quot;</span>
+    <span class="s1">tools:context</span><span class="s3">=&quot;.MainActivity&quot;</span><span class="s2">&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">TextView</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Welcome&quot;</span>
+        <span class="s1">android:textSize</span><span class="s3">=&quot;32sp&quot;</span>
+        <span class="s1">android:textStyle</span><span class="s3">=&quot;bold&quot;</span>
+        <span class="s1">android:textColor</span><span class="s3">=&quot;#000000&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">/&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">TextView</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Please enter your details&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;32dp&quot;</span>
+        <span class="s1">android:textColor</span><span class="s3">=&quot;#808080&quot;</span><span class="s2">/&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">TextView</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Email address&quot;</span>
+        <span class="s1">android:textStyle</span><span class="s3">=&quot;bold&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">/&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">com.google.android.material.textfield.TextInputLayout</span>
+        <span class="s1">style</span><span class="s3">=&quot;@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox&quot;</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;20dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusBottomEnd</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusBottomStart</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusTopEnd</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusTopStart</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">&gt;</span>
+
+        <span class="s2">&lt;</span><span class="s4">com.google.android.material.textfield.TextInputEditText</span>
+            <span class="s1">android:id</span><span class="s3">=&quot;@+id/edtEmailLog&quot;</span>
+            <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+            <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+            <span class="s1">android:inputType</span><span class="s3">=&quot;textEmailAddress&quot; </span><span class="s2">/&gt;</span>
+    <span class="s2">&lt;/</span><span class="s4">com.google.android.material.textfield.TextInputLayout</span><span class="s2">&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">TextView</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Password&quot;</span>
+        <span class="s1">android:textStyle</span><span class="s3">=&quot;bold&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">/&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">com.google.android.material.textfield.TextInputLayout</span>
+        <span class="s1">style</span><span class="s3">=&quot;@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox&quot;</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;30dp&quot;</span>
+        <span class="s1">app:passwordToggleEnabled</span><span class="s3">=&quot;true&quot;</span>
+        <span class="s1">app:boxCornerRadiusBottomEnd</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusBottomStart</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusTopEnd</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">app:boxCornerRadiusTopStart</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">&gt;</span>
+
+        <span class="s2">&lt;</span><span class="s4">com.google.android.material.textfield.TextInputEditText</span>
+            <span class="s1">android:id</span><span class="s3">=&quot;@+id/edtPasswordLog&quot;</span>
+            <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+            <span class="s1">android:layout_height</span><span class="s3">=&quot;wrap_content&quot;</span>
+            <span class="s1">android:inputType</span><span class="s3">=&quot;textPassword&quot; </span><span class="s2">/&gt;</span>
+    <span class="s2">&lt;/</span><span class="s4">com.google.android.material.textfield.TextInputLayout</span><span class="s2">&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">Button</span>
+        <span class="s1">android:id</span><span class="s3">=&quot;@+id/btnLog&quot;</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;56dp&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Sign in&quot;</span>
+        <span class="s1">android:backgroundTint</span><span class="s3">=&quot;#6A51A3&quot;</span>
+        <span class="s1">android:textAllCaps</span><span class="s3">=&quot;false&quot;</span>
+        <span class="s1">app:cornerRadius</span><span class="s3">=&quot;8dp&quot;</span>
+        <span class="s1">android:layout_marginBottom</span><span class="s3">=&quot;12dp&quot;</span><span class="s2">/&gt;</span>
+
+    <span class="s2">&lt;</span><span class="s4">Button</span>
+        <span class="s1">android:id</span><span class="s3">=&quot;@+id/btnReg&quot;</span>
+        <span class="s1">android:layout_width</span><span class="s3">=&quot;match_parent&quot;</span>
+        <span class="s1">android:layout_height</span><span class="s3">=&quot;56dp&quot;</span>
+        <span class="s1">android:text</span><span class="s3">=&quot;Register&quot;</span>
+        <span class="s1">android:backgroundTint</span><span class="s3">=&quot;#F0F0F0&quot;</span>
+        <span class="s1">android:textColor</span><span class="s3">=&quot;#6A51A3&quot;</span>
+        <span class="s1">android:textAllCaps</span><span class="s3">=&quot;false&quot;</span>
+        <span class="s1">app:cornerRadius</span><span class="s3">=&quot;8dp&quot;</span><span class="s2">/&gt;</span>
+
+<span class="s2">&lt;/</span><span class="s4">LinearLayout</span><span class="s2">&gt;</span></pre>
+</body>
+</html>
